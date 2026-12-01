@@ -1,8 +1,8 @@
-\# Texas Government Employee Salary Prediction
+# Texas Government Employee Salary Prediction
 
 
 
-\## Project Overview
+## Project Overview
 
 This project analyzes Texas government employee salary data and develops machine learning models to predict annual salaries.
 
@@ -12,51 +12,51 @@ The objective is to understand salary patterns, identify salary outliers, analyz
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
-\### Task 1: Data Analysis
+### Task 1: Data Analysis
 
-\- Explore the dataset and understand its structure.
+\ Explore the dataset and understand its structure.
 
-\- Handle missing values and unnecessary columns.
+\ Handle missing values and unnecessary columns.
 
-\- Analyze salary distributions and patterns.
+\ Analyze salary distributions and patterns.
 
-\- Identify salary outliers using the IQR method.
+\ Identify salary outliers using the IQR method.
 
-\- Visualize important findings.
+\ Visualize important findings.
 
 
 
-\### Task 2: Machine Learning Models
+### Task 2: Machine Learning Models
 
 The following regression algorithms were implemented and evaluated:
 
 
 
-\- Linear Regression
+\ Linear Regression
 
-\- Decision Tree Regressor
+\ Decision Tree Regressor
 
-\- Random Forest Regressor
+\ Random Forest Regressor
 
-\- XGBoost Regressor
-
-
-
-\### Task 3: Business Analysis
-
-\- Identify employees with unusually high salaries.
-
-\- Analyze salary differences between manager-designated roles and other employees.
-
-\- Examine employee records and average salaries by employment year.
+\ XGBoost Regressor
 
 
 
-\## Model Performance
+### Task 3: Business Analysis
+
+\ Identify employees with unusually high salaries.
+
+\ Analyze salary differences between manager-designated roles and other employees.
+
+\ Examine employee records and average salaries by employment year.
+
+
+
+## Model Performance
 
 
 
@@ -78,37 +78,37 @@ The following regression algorithms were implemented and evaluated:
 
 
 
-\## Technologies Used
+## Technologies Used
 
-\- Python
+\ Python
 
-\- Pandas
+\ Pandas
 
-\- NumPy
+\ NumPy
 
-\- Matplotlib
+\ Matplotlib
 
-\- Seaborn
+\ Seaborn
 
-\- Scikit-learn
+\ Scikit-learn
 
-\- XGBoost
+\ XGBoost
 
-\- Jupyter Notebook
-
-
-
-\## Project Files
+\ Jupyter Notebook
 
 
 
-\- `Texas\_Salary\_Prediction (1).ipynb` – Project notebook containing data analysis, preprocessing, visualizations, and machine learning models.
-
-\- `salary.csv` – Dataset used for analysis and prediction.
+## Project Files
 
 
 
-\## How to Run the Project
+\ `Texas\_Salary\_Prediction (1).ipynb` – Project notebook containing data analysis, preprocessing, visualizations, and machine learning models.
+
+\ `salary.csv` – Dataset used for analysis and prediction.
+
+
+
+## How to Run the Project
 
 
 
@@ -122,25 +122,25 @@ The following regression algorithms were implemented and evaluated:
 
 
 
-\## Key Learnings
+## Key Learnings
 
-\- Data cleaning and preprocessing
+\ Data cleaning and preprocessing
 
-\- Exploratory Data Analysis
+\ Exploratory Data Analysis
 
-\- Feature engineering
+\ Feature engineering
 
-\- Outlier detection using IQR
+\ Outlier detection using IQR
 
-\- Categorical encoding and numerical scaling
+\ Categorical encoding and numerical scaling
 
-\- Regression model development and evaluation
+\ Regression model development and evaluation
 
-\- Business insights from employee salary data
+\ Business insights from employee salary data
 
 
 
-\## Conclusion
+## Conclusion
 
 Linear Regression achieved the best initial performance among the four evaluated models. The project demonstrates the application of data analysis and machine learning techniques to government employee salary data.
 
