@@ -18,15 +18,15 @@ The objective is to understand salary patterns, identify salary outliers, analyz
 
 ### Task 1: Data Analysis
 
-\ Explore the dataset and understand its structure.
+ Explore the dataset and understand its structure.
 
-\ Handle missing values and unnecessary columns.
+ Handle missing values and unnecessary columns.
 
-\ Analyze salary distributions and patterns.
+ Analyze salary distributions and patterns.
 
-\ Identify salary outliers using the IQR method.
+ Identify salary outliers using the IQR method.
 
-\ Visualize important findings.
+ Visualize important findings.
 
 
 
@@ -36,23 +36,23 @@ The following regression algorithms were implemented and evaluated:
 
 
 
-\ Linear Regression
+ Linear Regression
 
-\ Decision Tree Regressor
+ Decision Tree Regressor
 
-\ Random Forest Regressor
+ Random Forest Regressor
 
-\ XGBoost Regressor
+ XGBoost Regressor
 
 
 
 ### Task 3: Business Analysis
 
-\ Identify employees with unusually high salaries.
+ Identify employees with unusually high salaries.
 
-\ Analyze salary differences between manager-designated roles and other employees.
+ Analyze salary differences between manager-designated roles and other employees.
 
-\ Examine employee records and average salaries by employment year.
+ Examine employee records and average salaries by employment year.
 
 
 
@@ -61,40 +61,35 @@ The following regression algorithms were implemented and evaluated:
 
 
 | Model | MAE | RMSE | R² |
-
 |---|---:|---:|---:|
-
 | Linear Regression | 3320.89 | 6880.83 | 0.9263 |
-
 | Decision Tree | 10392.58 | 17147.25 | 0.5422 |
-
 | Random Forest | 10401.42 | 16821.25 | 0.5595 |
-
 | XGBoost | 9098.13 | 13764.94 | 0.7050 |
 
 
 
-\*\*Best initial model:\*\* Linear Regression, based on the current test-set results. Further validation is required before production deployment.
+**Best initial model:** Linear Regression, based on the current test-set results. Further validation is required before production deployment.
 
 
 
 ## Technologies Used
 
-\ Python
+ Python
 
-\ Pandas
+ Pandas
 
-\ NumPy
+ NumPy
 
-\ Matplotlib
+ Matplotlib
 
-\ Seaborn
+ Seaborn
 
-\ Scikit-learn
+ Scikit-learn
 
-\ XGBoost
+ XGBoost
 
-\ Jupyter Notebook
+ Jupyter Notebook
 
 
 
@@ -102,9 +97,9 @@ The following regression algorithms were implemented and evaluated:
 
 
 
-\ `Texas\_Salary\_Prediction (1).ipynb` – Project notebook containing data analysis, preprocessing, visualizations, and machine learning models.
+ `Texas_Salary_Prediction (1).ipynb` – Project notebook containing data analysis, preprocessing, visualizations, and machine learning models.
 
-\ `salary.csv` – Dataset used for analysis and prediction.
+ `salary.csv` – Dataset used for analysis and prediction.
 
 
 
@@ -112,31 +107,31 @@ The following regression algorithms were implemented and evaluated:
 
 
 
-1\. Clone this repository.
+1. Clone this repository.
 
-2\. Install the required Python libraries.
+2. Install the required Python libraries.
 
-3\. Open the Jupyter Notebook.
+3. Open the Jupyter Notebook.
 
-4\. Run the notebook cells in order.
+4. Run the notebook cells in order.
 
 
 
 ## Key Learnings
 
-\ Data cleaning and preprocessing
+ Data cleaning and preprocessing
 
-\ Exploratory Data Analysis
+ Exploratory Data Analysis
 
-\ Feature engineering
+ Feature engineering
 
-\ Outlier detection using IQR
+ Outlier detection using IQR
 
-\ Categorical encoding and numerical scaling
+ Categorical encoding and numerical scaling
 
-\ Regression model development and evaluation
+ Regression model development and evaluation
 
-\ Business insights from employee salary data
+ Business insights from employee salary data
 
 
 
